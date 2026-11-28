@@ -1,0 +1,26 @@
+{
+  "name": "weather-story-short",
+  "version": "1.0.0",
+  "description": "Animated vertical cartoon short: The Child Who Drew the Weather (Remotion + Three.js)",
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render src/index.ts WeatherShort out/video.mp4 --codec h264 --crf 16 --scale 1.3333",
+    "build": "remotion bundle src/index.ts out/bundle.js"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/three": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/three": "0.160.0",
+    "typescript": "^5.0.0"
+  }
+}
